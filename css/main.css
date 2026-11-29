@@ -552,10 +552,10 @@ button {
         align-items: center;
         padding: 0 20vw;
 		img {
-			/* width: auto;
-            height: 80vh; */
-			width: 100%;
-			height: auto;
+			width: auto;
+            height: 80vh;
+			/* width: 100%;
+			height: auto; */
             /* padding: 0 150px; */
 		}
 	}
