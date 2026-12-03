@@ -1082,6 +1082,20 @@ footer > .container { width: 100%; padding: 0; }
 	}
 
 
+	/* PROJECTS QUERY CSS */
+
+	.single-project-display {
+	    .single-project-element {
+	        .single-el-container {
+	            img {
+	                width: 60%;
+	                height: auto;
+	            }
+	        }
+	    }
+	}
+
+
 	/* SERVICES QUERY CSS */
 
 	.services-sect > .container > .services-content { padding-bottom: 0 }
