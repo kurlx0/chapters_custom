@@ -79,7 +79,7 @@ const cardElements = [
 		}
 	},
 	{
-		src: "design_01.JPEG",
+		src: "design_01.jpeg",
 		title: "Designing",
 		id: 4,
 		images: {
