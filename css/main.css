@@ -518,20 +518,36 @@ button {
     background: #020f17d9;
     backdrop-filter: blur(4px);
     visibility: hidden;
-	transition: 0.5s;
+	transition: 0.3s;
 	border-bottom-left-radius: 50%;
 	border-bottom-left-radius: 100%;
 
 	.internal-nav {
-		position: absolute;
+		/*position: absolute;
 		top: 20px;
 		right: 20px;
 		color: var(--pure-white);
+		transition: 0.2s;*/;
+
+		position: fixed;
+        width: 100%;
+        height: 100vh;
+        /* top: 20px; */
+        /* right: 20px; */
+        color: var(--pure-white);
+        /*transition: 0.2s;*/
+        /*z-index: 100;*/
+		
 		
 		/*.fa-ellipsis-vertical {
 			z-
 		}*/
-		.fa-xmark { cursor: pointer; }
+		.fa-xmark {
+			cursor: pointer;
+			position: relative;
+			float: right;
+			margin: 20px 20px 0 0;
+		}
 	}
 	.single-project-element {
 		/*width: 80%;
@@ -560,6 +576,8 @@ button {
 	            height: 80vh;
 	            margin: 0 auto;
 	            display: block;
+	            z-index: 200;
+                position: relative;
 			}
 		}
 	}
@@ -1082,20 +1100,6 @@ footer > .container { width: 100%; padding: 0; }
 	}
 
 
-	/* PROJECTS QUERY CSS */
-
-	.single-project-display {
-	    .single-project-element {
-	        .single-el-container {
-	            img {
-	                width: 60%;
-	                height: auto;
-	            }
-	        }
-	    }
-	}
-
-
 	/* SERVICES QUERY CSS */
 
 	.services-sect > .container > .services-content { padding-bottom: 0 }
@@ -1336,6 +1340,19 @@ footer > .container { width: 100%; padding: 0; }
         background-size: cover;
         background-repeat: no-repeat;
     }
+
+    /* PROJECTS QUERY CSS */
+
+	.single-project-display {
+	    .single-project-element {
+	        .single-el-container {
+	            img {
+	                width: 60%;
+	                height: auto;
+	            }
+	        }
+	    }
+	}
 
 	.services-sect, .projects-sect, .contact-sect {
 		padding-bottom: 40px;

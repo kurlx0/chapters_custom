@@ -56,7 +56,7 @@ const cardElements = [
 			0: "pictures/projects/printing/PVC_ID.PNG",
 			1: "pictures/projects/printing/01.jpeg",
 			2: "pictures/projects/printing/02.jpeg",
-			2: "pictures/projects/printing/03.jpeg",
+			3: "pictures/projects/printing/03.jpeg",
 			4: "pictures/projects/printing/04.jpeg",
 			5: "pictures/projects/printing/05.jpeg",
 			6: "pictures/projects/printing/06.jpeg",
@@ -144,7 +144,12 @@ projectsArray.forEach((el, i) => {
 		// singleProjectDisplay.style.transition = '0.7s';
 		singleProjectDisplay.classList.add('visible');
 		// const elements = 
-		singleProjectElement.innerHTML = ''
+		singleProjectElement.innerHTML = '';
+
+		leftArrow.style.display = 'flex';
+		rightArrow.style.display = 'flex';
+
+		singleProjectElement.scrollLeft = 0;
 
 		for (j = 0; j < Object.keys(cardElements[i].images).length; j++) {
 			console.log(j);
@@ -172,7 +177,9 @@ const internalNav = document.getElementById('internal-nav');
 
 internalNav.addEventListener('click', () => {
 	// singleProjectDisplay.style.visibility = 'hidden';
-	singleProjectDisplay.classList.remove('visible')
+	singleProjectDisplay.classList.remove('visible');
+	rightArrow.style.display = 'none';
+	leftArrow.style.display = 'none';
 });
 
 const leftArrow = document.getElementById('left-arrow');
